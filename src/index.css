@@ -1,0 +1,87 @@
+body {
+  background-color: #f0f2f5;
+}
+
+.bg-light-gray {
+  background-color: #ffffff !important;
+  border: 1px solid #e0e0e0;
+  max-width: 650px;
+}
+
+.btn-custom-purple {
+  background-color: #6a1b9a !important;
+  border-color: #6a1b9a !important;
+  color: white !important;
+  font-weight: bold;
+  padding: 8px 15px;
+  border-radius: 8px;
+}
+
+.btn-custom-purple:hover {
+  background-color: #7b1fa2 !important;
+  border-color: #7b1fa2 !important;
+}
+
+.text-dark-blue {
+  color: #1a237e;
+  font-weight: 700;
+}
+
+.task-card {
+  border: none;
+  border-radius: 10px;
+  background-color: #ffffff;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.task-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05) !important;
+}
+
+.task-label {
+  font-weight: 400;
+  color: #757575;
+  font-size: 0.85rem;
+}
+
+.task-name-text {
+  font-weight: 600;
+  color: #212121;
+  font-size: 1rem;
+}
+
+.priority-badge, .status-badge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: 5px;
+  text-transform: uppercase;
+}
+
+.status-circle {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid #bdbdbd;
+  background-color: transparent;
+  transition: all 0.2s;
+}
+
+.status-circle.done {
+  border-color: #43a047;
+  background-color: #43a047;
+}
+
+.status-circle.not-done {
+  border-color: #757575;
+}
+
+
+.task-actions .btn-link {
+  color: #757575 !important;
+}
+
+.task-actions .btn-link:hover {
+  color: #6a1b9a !important;
+}
